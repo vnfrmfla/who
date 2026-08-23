@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026. 마이크로디그리형 연수 안내</title>
+    <style>
+        /* Glassmorphism & Modern UI Design */
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+        
+        body {
+            font-family: 'Pretendard', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            margin: 0;
+            padding: 40px 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 28px;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        h2 {
+            color: #34495e;
+            font-size: 20px;
+            margin-top: 0;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .step-card {
+            background: rgba(255, 255, 255, 0.7);
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 25px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+            margin-top: 10px;
+        }
+
+        .btn-download:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+        }
+
+        .alert-box {
+            background-color: #fff3cd;
+            color: #856404;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #ffeeba;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .alert-box strong {
+            color: #d35400;
+        }
+
+        pre {
+            background: #2d3436;
+            color: #f1f2f6;
+            padding: 20px;
+            border-radius: 10px;
+            white-space: pre-wrap;
+            font-size: 15px;
+            line-height: 1.6;
+            overflow-x: auto;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        ol {
+            line-height: 1.8;
+            font-size: 16px;
+        }
+        
+        code {
+            background: rgba(0, 0, 0, 0.08);
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-family: 'Consolas', monospace;
+            color: #e74c3c;
+            font-weight: bold;
+        }
+
+        .footer-text {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛠️ AI 활용 프로그래밍 연수 안내</h1>
+        
+        <!-- STEP 1 -->
+        <div class="step-card">
+            <h2>1. XAMPP 프로그램 설치하기</h2>
+            <p>로컬 PC에서 PHP와 MySQL 서버 환경을 구축하기 위해 XAMPP 프로그램을 설치합니다.</p>
+            <p>아래 버튼을 클릭하여 설치 파일을 다운로드하고 실행해 주세요.</p>
+            <a href="http://banna.co.kr/student/xampp/xampp.exe" class="btn-download">⬇️ XAMPP 다운로드 (xampp.exe)</a>
+            <p style="margin-top:15px; font-size: 14px; color: #555;">※ 설치 완료 후 <strong>XAMPP Control Panel</strong>을 실행하여 <strong>Apache</strong>와 <strong>MySQL</strong>의 [Start] 버튼을 눌러주세요.</p>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="step-card">
+            <h2>2. 제미나이(Gemini)에 질문하기</h2>
+            <p>AI를 활용하여 필요한 프로그램을 자동으로 생성하는 과정입니다.</p>
+            
+            <div class="alert-box">
+                💡 <strong>필수 설정:</strong> 질문을 입력하기 전에 반드시 제미나이 설정에서 <strong>[Canvas]</strong>와 <strong>[Pro]</strong> 모델을 선택해 주세요.
+            </div>
+
+            <p>아래의 텍스트를 복사하여 제미나이 대화창에 그대로 붙여넣기 후 질문해 보세요.</p>
+            
+            <pre>2026. 지역 대학 연계 마이크로디그리형 연수 대상자 명단을 등록하고 관리하는 프로그램 php로 작성해줘.
+
+연번은 자동, 설립 구분(공립/사립), 소속교, 학교급(초/중/고), 성명, 비고를 입력할 수 있게 해줘.
+
+xampp 프로그램을 이용하여 사용자는 root 암호는 없어. DB와 테이블을 자동으로 만들어 주고 하나의 파일로 만들어줘</pre>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="step-card">
+            <h2>3. 프로그램 저장 및 실행하기</h2>
+            <p>제미나이가 작성해 준 코드를 저장하고 웹 브라우저에서 결과를 확인합니다.</p>
+            <ol>
+                <li>제미나이가 생성해 준 전체 코드를 복사합니다.</li>
+                <li>내 컴퓨터에서 <code>c:\xampp\htdocs</code> 폴더로 이동합니다.</li>
+                <li>새 텍스트 문서를 만들고 복사한 코드를 붙여넣은 뒤, 파일 이름을 <code>index.php</code>로 저장합니다.</li>
+                <li>웹 브라우저(크롬, 엣지 등)를 실행합니다.</li>
+                <li>주소창에 <strong>127.0.0.1</strong> 또는 <strong>localhost</strong>를 입력하고 엔터를 칩니다.</li>
+                <li>화면에 프로그램이 정상적으로 나타나고 작동하는지 확인합니다.</li>
+            </ol>
+        </div>
+
+        <div class="footer-text">
+            성공적인 연수를 응원합니다! 원활한 진행을 위해 안내 순서를 차근차근 따라와 주세요.
+        </div>
+    </div>
+</body>
+</html>
